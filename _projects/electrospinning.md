@@ -34,7 +34,6 @@ Below are two videos from the production process: one shows fiber formation usin
   <p><strong>Right:</strong> Two-fluid setup for creating composite fibers.</p>
 </div>
 
-
 Below are two images capturing the fibers produced through electrospinning. The optical image shows the overall structure, while the scanning electron microscopy image reveals the fine details and texture at a microscopic level.
 
 <div class="row justify-content-sm-center">
@@ -69,10 +68,7 @@ Below are images showing liquid crystals on their own and integrated within fibe
     Image 2: Liquid crystals embedded within electrospun fibers.
 </div>
 
-
-
 Holding a PhD in electrospinning, I have gained hands-on experience by designing my own setups and operating a range of machines—both commercial and self-built. My work has taken me across Luxembourg, Portugal, Spain, and Slovenia, where I explored innovative techniques to produce high-quality nanofibers. Below are images and videos that capture the process and showcase the intricate results of these projects.
-
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -86,7 +82,6 @@ Holding a PhD in electrospinning, I have gained hands-on experience by designing
     Picture 1: Captured in Spain with commercial electrospinning equipment.
     Picture 2: A self-designed, basic electrospinning setup in the lab
 </div>
-
 
 ---
 

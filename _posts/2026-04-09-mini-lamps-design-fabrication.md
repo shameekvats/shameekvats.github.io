@@ -26,6 +26,7 @@ What made this build exciting was the balance between form and function. The des
 ## Project Goal
 
 The goal was to create mini lamps that:
+
 - Have a strong design identity in a small footprint
 - Are practical for ambient desk or bedside lighting
 - Can be produced reliably with additive manufacturing
@@ -64,6 +65,7 @@ Designing these lamps gave me room to experiment creatively while still applying
 ## Why This Build Matters
 
 For me, this project is not about printing a single object; it is about building a repeatable process for design-led fabrication:
+
 - Start from intent (what should this object do?)
 - Explore multiple CAD directions
 - Prototype and fabricate
@@ -74,6 +76,7 @@ That process is central to how I work as a maker-engineer and how I approach fut
 ## Next Iterations
 
 Future mini-lamp versions may include:
+
 - Additional form variants and size options
 - Material and finish variations
 - Improved internal layout for cleaner assembly
@@ -85,4 +88,4 @@ See the broader portfolio context for this work here: [Design & Prototyping proj
 
 ---
 
-*This project is part of my broader design and prototyping portfolio focused on additive manufacturing, prototyping, and functional creative products.*
+_This project is part of my broader design and prototyping portfolio focused on additive manufacturing, prototyping, and functional creative products._

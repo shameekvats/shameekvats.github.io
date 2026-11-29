@@ -26,6 +26,7 @@ The Microsoft Surface Go 3 is an interesting piece of hardware—compact, portab
 With Windows 10 support ending in October 2025 and Windows 11 being somewhat demanding on older hardware, Linux presents an excellent alternative to keep perfectly functional devices out of landfills. The Surface Go 3, while not a powerhouse, has enough capability to run a lightweight Linux distribution smoothly.
 
 Ubuntu was my distribution of choice for several reasons:
+
 - Wide hardware support and active community
 - Excellent documentation and troubleshooting resources
 - Regular security updates and LTS (Long Term Support) versions
@@ -36,6 +37,7 @@ The Surface Go 3's hardware—with its modest RAM and processor—actually benef
 ## Prerequisites
 
 Before beginning the installation, you'll need:
+
 - A USB drive (at least 4GB)
 - The Surface Go 3 itself
 - Another computer to create the bootable USB (I used a Mac)
@@ -76,6 +78,7 @@ Unlike traditional PCs, the Surface Go 3 has its own unique method for accessing
 4. Continue holding Volume Up until the Surface UEFI screen appears
 
 Once in the UEFI:
+
 1. Navigate to **"Security"** tab
 2. Find **"Secure Boot"** settings
 3. Change from **"Microsoft Only"** to **"None"** or **"Disabled"**
@@ -84,6 +87,7 @@ Once in the UEFI:
 ### Configure Boot Order
 
 While still in the UEFI menu:
+
 1. Navigate to **"Boot Configuration"**
 2. Move **"USB Storage"** to the top of the boot order
 3. Save and exit
@@ -151,6 +155,7 @@ This command updates the package list and upgrades all installed packages to the
 ### Check Hardware Functionality
 
 At this point, test the basic hardware:
+
 - ✅ Touch screen should work
 - ✅ Physical keyboard (if attached)
 - ✅ Wi-Fi connectivity
@@ -167,6 +172,7 @@ The standard Ubuntu kernel provides basic Surface support, but to unlock full fu
 ### What is the Linux Surface Kernel?
 
 The linux-surface project is a community effort to provide enhanced Linux support for Microsoft Surface devices. It includes:
+
 - Optimized drivers for Surface-specific hardware
 - Improved touch and stylus input
 - Better battery management
@@ -240,6 +246,7 @@ After installing the linux-surface kernel, the Surface Pen should work automatic
 You may need to adjust boot order in UEFI or check that Secure Boot is properly configured. Boot into UEFI (Volume Up + Power) and verify settings.
 
 For more detailed troubleshooting and device-specific issues, visit:
+
 - [Linux Surface Wiki](https://github.com/linux-surface/linux-surface/wiki)
 - [Linux Surface GitHub Issues](https://github.com/linux-surface/linux-surface/issues)
 - [Ubuntu Forums](https://ubuntuforums.org/)
@@ -249,6 +256,7 @@ For more detailed troubleshooting and device-specific issues, visit:
 After completing the installation and setup, the Surface Go 3 running Ubuntu feels significantly more responsive than it did with Windows 11. Applications launch faster, multitasking is smoother, and the overall system feels less sluggish.
 
 ### What Works Well:
+
 - **Web browsing**: Firefox and Chrome run smoothly
 - **Light development**: VS Code works great for coding
 - **Media consumption**: YouTube, streaming services all work perfectly
@@ -264,22 +272,26 @@ For my use case—casual browsing, reading documentation, light coding, and medi
 Throughout this installation journey, I found these resources invaluable:
 
 ### Official Documentation
+
 - [Ubuntu Desktop Download](https://ubuntu.com/download/desktop)
 - [Linux Surface GitHub Repository](https://github.com/linux-surface/linux-surface)
 - [Linux Surface Installation Guide](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup)
 - [Linux Surface Camera Support](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
 
 ### Tools Used
+
 - [Balena Etcher](https://etcher.balena.io/) - USB creation tool
 - [Rufus](https://rufus.ie/) - Alternative USB creation tool (Windows)
 
 ### Helpful Blog Posts
+
 - [The Privacy Dad's Guide to Ubuntu on Surface Go 3](https://theprivacydad.com/ubuntu-on-a-windows-surface-go-3/)
 - [Rockford Lhotka's Experience Running Linux on Surface Go](https://blog.lhotka.net/2025/04/22/Running-Linux-on-My-Surface-Go)
 - [How to Convert the Microsoft Surface Go 2 into the Perfect Linux Tablet](https://julianschweigert.medium.com/how-to-convert-the-microsoft-surface-go-2-into-the-perfect-linux-tablet-f9527b8f3499) - Comprehensive guide with UI customization and development environment setup
 - [Turning This Tiny Laptop into a Linux Work Machine](https://www.zdnet.com/article/x-plus-storm-10-review/) - ZDNET review highlighting Linux performance on compact devices
 
 ### Video Tutorials
+
 - [How to Access Surface UEFI](https://www.youtube.com/watch?v=6_EHEmz_j4o)
 - [Creating Bootable USB with dd](https://linuxiac.com/how-to-create-bootable-usb-drive-using-dd-command/)
 
@@ -293,4 +305,4 @@ The Linux community's work on the linux-surface project demonstrates the power o
 
 ---
 
-*Have you tried installing Linux on a Surface device? What was your experience? Feel free to reach out and share your story!*
+_Have you tried installing Linux on a Surface device? What was your experience? Feel free to reach out and share your story!_

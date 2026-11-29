@@ -38,6 +38,7 @@ This is where Vercel entered the picture. Vercel provides the infrastructure nee
 For the actual site construction, I kept things straightforward: HTML and CSS. There's something satisfying about building with fundamental web technologies—no complex frameworks, no excessive dependencies. Just clean, semantic markup and styling that works across devices.
 
 This approach had several advantages:
+
 - **Lightweight and fast**: No heavy JavaScript frameworks meant quick load times
 - **Easy to maintain**: Simple codebase that's easy to update
 - **Full control**: Direct manipulation of every element without fighting a framework's opinions
@@ -48,6 +49,7 @@ This approach had several advantages:
 Integrating Stripe as the payment gateway was, without question, the most significant challenge of the project. Payment processing isn't just about collecting credit card numbers—it involves security, compliance, error handling, and user trust. Every step needs to work flawlessly because any hiccup directly impacts revenue and user experience.
 
 The integration required careful attention to:
+
 - **Security**: Ensuring payment data is transmitted securely
 - **User experience**: Making the checkout process intuitive and reassuring
 - **Error handling**: Gracefully managing declined cards or connection issues
@@ -82,4 +84,4 @@ For now, though, the platform does what it set out to do: connect electronic mus
 
 ---
 
-*This project demonstrated that effective web platforms don't always require cutting-edge frameworks—sometimes clear purpose, solid fundamentals, and careful integration of key features like payment processing are all you need.*
+_This project demonstrated that effective web platforms don't always require cutting-edge frameworks—sometimes clear purpose, solid fundamentals, and careful integration of key features like payment processing are all you need._

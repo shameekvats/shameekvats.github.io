@@ -26,6 +26,7 @@ The result is a 3D printed dock that combines charging support, viewing angle op
 ## Project Goal
 
 The main objective was to create a desk dock that:
+
 - Supports iPhone StandBy mode in landscape orientation
 - Integrates cleanly with a wireless charging setup
 - Includes practical storage for small desk essentials
@@ -60,6 +61,7 @@ I started in CAD with dimension-driven constraints around phone size, charging z
 For me, this project represents the kind of maker work I want to do more of: practical, engineered, and user-oriented. It demonstrates how additive manufacturing can move beyond simple prints into real functional products that solve everyday needs.
 
 This build also reflects a broader workflow I use across projects:
+
 - Translate a real use case into design requirements
 - Prototype quickly and test in real context
 - Iterate until function and form are both reliable
@@ -71,6 +73,7 @@ This project was inspired by the [Overwerk iPhone StandBy Dock](https://store.ov
 ## Next Iterations
 
 Future versions may include:
+
 - Multi-device compatibility across iPhone sizes/cases
 - Cable routing refinements
 - Material and finish variants for different desk aesthetics
@@ -78,4 +81,4 @@ Future versions may include:
 
 ---
 
-*This project is part of my broader design and prototyping portfolio, where I focus on additive manufacturing, functional prototyping, and electronics-integrated builds.*
+_This project is part of my broader design and prototyping portfolio, where I focus on additive manufacturing, functional prototyping, and electronics-integrated builds._

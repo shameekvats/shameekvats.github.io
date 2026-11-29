@@ -56,16 +56,16 @@ I enjoy building clean, functional websites that effectively communicate informa
                     <a href="https://t-3d.me/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">Project t-3d</a>
                 </h4>
                 <p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 1rem;">Personal 3D printing journey from hobbyist to creator</p>
-                
+
                 <!-- Tech Badges -->
                 <div style="margin-bottom: 1rem;">
                     <span style="display: inline-block; background: #198754; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">Astro</span>
                     <span style="display: inline-block; background: #6c757d; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">HTML/CSS</span>
                     <span style="display: inline-block; background: #ffc107; color: black; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">JavaScript</span>
                 </div>
-                
+
                 <p style="font-size: 0.85rem; line-height: 1.5;">Lightning-fast static site built with Astro. Documents design philosophy, milestones, and technical evolution with optimized assets and clean layouts.</p>
-                
+
                 <div style="margin-top: 1rem;">
                     <a href="https://t-3d.me/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary" style="margin-right: 0.5rem;">Visit Site →</a>
                 </div>
@@ -86,16 +86,16 @@ I enjoy building clean, functional websites that effectively communicate informa
                     <a href="https://www.biocel3d.eu/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">BioCel-3D</a>
                 </h4>
                 <p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 1rem;">Research consortium for sustainable cellulose composites</p>
-                
+
                 <!-- Tech Badges -->
                 <div style="margin-bottom: 1rem;">
                     <span style="display: inline-block; background: #0d6efd; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">Jekyll</span>
                     <span style="display: inline-block; background: #6c757d; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">HTML/CSS</span>
                     <span style="display: inline-block; background: #0dcaf0; color: black; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">Liquid</span>
                 </div>
-                
+
                 <p style="font-size: 0.85rem; line-height: 1.5;">Research platform showcasing sustainable cellulose fiber development for 3D printed composites. Features project updates, publications, and collaboration opportunities.</p>
-                
+
                 <div style="margin-top: 1rem;">
                     <a href="https://www.biocel3d.eu/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary" style="margin-right: 0.5rem;">Visit Site →</a>
                 </div>
@@ -116,20 +116,21 @@ I enjoy building clean, functional websites that effectively communicate informa
                     <a href="https://www.lowkey.lu/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">Lowkey</a>
                 </h4>
                 <p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 1rem;">Modern web platform for creative projects</p>
-                
+
                 <!-- Tech Badges -->
                 <div style="margin-bottom: 1rem;">
                     <span style="display: inline-block; background: #0d6efd; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">Jekyll</span>
                     <span style="display: inline-block; background: #6c757d; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">HTML/CSS</span>
                     <span style="display: inline-block; background: #0dcaf0; color: black; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">Liquid</span>
                 </div>
-                
+
                 <p style="font-size: 0.85rem; line-height: 1.5;">A clean, modern web platform featuring responsive design and intuitive user experience. Built with attention to detail and performance optimization.</p>
-                
+
                 <div style="margin-top: 1rem;">
                     <a href="https://www.lowkey.lu/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary" style="margin-right: 0.5rem;">Visit Site →</a>
                 </div>
             </div>
         </div>
     </div>
+
 </div>

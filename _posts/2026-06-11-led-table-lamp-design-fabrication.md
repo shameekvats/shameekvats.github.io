@@ -26,6 +26,7 @@ The design centers on a tall ribbed cylinder shade mounted on a minimal wooden b
 ## Project Goal
 
 The mini lamps were expressive and fun, but limited in practical output. This project had a clear functional target:
+
 - Produce genuine ambient lighting — not just a visual accent
 - Be large enough to hold presence in a room
 - Use a shade geometry that distributes light softly and evenly
@@ -56,6 +57,7 @@ The CAD model also informed the LED housing integration — the base cavity is s
 ## Variants and Exploration
 
 One of the advantages of working from a parametric CAD base is that design variations are cheap. Beyond the original white ribbed version, I explored:
+
 - **Blue ribbed** — same fluted geometry in a bold accent color
 - **Diamond-textured** — a faceted surface pattern for a completely different light diffusion character
 
@@ -70,6 +72,7 @@ Getting all of that right in a single print-and-assemble workflow — without an
 ## Next Iterations
 
 Future versions may explore:
+
 - Dimmable LED integration with a touch-sensitive base
 - Taller and narrower proportions for a floor-lamp variant
 - Two-tone prints pairing translucent shade material with an opaque colored base
@@ -81,4 +84,4 @@ See the broader portfolio context for this work here: [Design & Prototyping proj
 
 ---
 
-*This project is part of my broader design and prototyping portfolio focused on additive manufacturing, prototyping, and functional creative products.*
+_This project is part of my broader design and prototyping portfolio focused on additive manufacturing, prototyping, and functional creative products._
