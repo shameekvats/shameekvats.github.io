@@ -78,4 +78,4 @@ Future versions may include:
 
 ---
 
-*This project is part of my broader design and fabrication portfolio, where I focus on additive manufacturing, functional prototyping, and electronics-integrated builds.*
+*This project is part of my broader design and prototyping portfolio, where I focus on additive manufacturing, functional prototyping, and electronics-integrated builds.*

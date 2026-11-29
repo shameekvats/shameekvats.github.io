@@ -1,16 +1,16 @@
 ---
 layout: page
-title: additive manufacturing
-description: designing and fabricating functional parts
+title: design & prototyping
+description: from CAD design to 3D-printed functional prototypes
 img: assets/img/project_headers/3dprint.jpg
 importance: 2
 category: portfolio #work
 related_publications: false #true
 ---
 
-## Additive Manufacturing, Prototyping, and Design
+## Design and Prototyping
 
-Selected work in additive manufacturing, prototyping, and fabrication. The focus is on functional objects, electronics-integrated builds, art pieces, and lighting projects.
+Selected work in design and prototyping, from CAD concepts to functional parts made with additive manufacturing. The focus is on functional objects, electronics-integrated builds, art pieces, and lighting projects.
 
 I work across concept development, CAD, slicing, print optimization, finishing, and workshop facilitation. Detailed build notes and process writeups can be added later as blog posts.
 
