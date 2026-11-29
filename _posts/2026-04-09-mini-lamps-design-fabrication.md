@@ -81,8 +81,8 @@ Future mini-lamp versions may include:
 
 ## Explore More
 
-See the broader portfolio context for this work here: [Design and Fabrication Project Page]({{ '/projects/3dprint/' | relative_url }}).
+See the broader portfolio context for this work here: [Design & Prototyping project page]({{ '/projects/3dprint/' | relative_url }}).
 
 ---
 
-*This project is part of my broader design and fabrication portfolio focused on additive manufacturing, prototyping, and functional creative products.*
+*This project is part of my broader design and prototyping portfolio focused on additive manufacturing, prototyping, and functional creative products.*

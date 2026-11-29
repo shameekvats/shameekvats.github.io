@@ -57,5 +57,5 @@ A background in polymer science and materials engineering underpins all of it. A
 <div class="row mt-4 mb-2 justify-content-center">
   {% include feature_card.liquid url="/publications/" image="assets/img/publication_preview/textile_recycling.png" alt="Recycled textile fibres" title="Waste Textile Recycling" text="Turning waste cotton, polyester and blended textiles back into fibres" %}
   {% include feature_card.liquid url="/projects/electrospinning/" image="assets/img/project_headers/espin.jpg" alt="Electrospinning nanofibres" title="Electrospinning" text="Nano- and microfibres from recycled and bio-based polymers" %}
-  {% include feature_card.liquid url="/projects/3dprint/" image="assets/img/project_headers/3dprint.jpg" alt="3D-printed functional parts" title="Design &amp; Fabrication" text="Parametric CAD, functional prototypes and additive manufacturing" %}
+  {% include feature_card.liquid url="/projects/3dprint/" image="assets/img/project_headers/3dprint.jpg" alt="3D-printed functional parts" title="Design &amp; Prototyping" text="Parametric CAD, functional prototypes and additive manufacturing" %}
 </div>
