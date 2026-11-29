@@ -125,9 +125,9 @@ ninja.data = [{
           window.location.href = "/blog/2025/industrial-robotics-automation/";
         
       },
-    },{id: "projects-additive-manufacturing",
-          title: 'additive manufacturing',
-          description: "designing and fabricating functional parts",
+    },{id: "projects-design-amp-prototyping",
+          title: 'design &amp;amp; prototyping',
+          description: "from CAD design to 3D-printed functional prototypes",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3dprint/";
             },},{id: "projects-electrospinning",
