@@ -1,16 +1,17 @@
 ---
-layout: page
-title: e-waste server build
-description: converting an old HP Mini into a headless file server
-img: assets/img/project_headers/home_server.jpg
-importance: 5
-category: portfolio
-related_publications: false
+layout: post
+title: "E-Waste Server Build: Turning an Old HP Mini into a Home File Server"
+date: 2026-01-08
+thumbnail: assets/img/project_home_server/filebrowser-web.jpg
+description: A step-by-step guide to turning a 32-bit HP Mini netbook into a low-power, headless file server with Debian 12, SSH, Samba and FileBrowser
+tags: e-waste self-hosting linux debian home-server
+categories: linux
+featured: true
 ---
 
 ## From E-Waste to Essential Home Infrastructure
 
-In an era where perfectly functional hardware is often discarded for newer models, this project demonstrates how an old 32-bit HP Mini netbook can be transformed into a capable home server. What started as a curiosity about repurposing old hardware evolved into a fully documented, production-ready file server that's been running reliably for months.
+In an era where perfectly functional hardware is often discarded for newer models, I wanted to see whether an old 32-bit HP Mini netbook could still do a useful job. This post walks through how I turned it into a capable home server, so you can do the same with your own old laptop. What started as a curiosity about repurposing old hardware evolved into a fully documented, production-ready file server that's been running reliably for months.
 
 The result is a low-power, headless server accessible via SSH, web browser, and native file sharing—all while consuming just 10-15W of power. This project proves that sustainability and functionality can go hand in hand.
 
@@ -96,16 +97,16 @@ The reference hardware for this project is an HP Mini netbook—a device that wo
 
 <div class="row mt-4">
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/project_home_server/hp-mini-1.jpg" title="FileBrowser Interface" class="img-fluid rounded z-depth-1" %}
-        <div class="caption">FileBrowser web interface for easy file management</div>
+        {% include figure.liquid path="assets/img/project_home_server/hp-mini-1.jpg" title="Installing Debian 12" alt="HP Mini netbook showing the Debian 12 installer" class="img-fluid rounded z-depth-1" %}
+        <div class="caption">Installing Debian 12 (i386) on the HP Mini</div>
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/project_home_server/hp-mini-headless.jpg" title="HP Mini Server Hardware" class="img-fluid rounded z-depth-1" %}
-        <div class="caption">The HP Mini netbook repurposed as a home server with custom 3D printed stand</div>
+        {% include figure.liquid path="assets/img/project_home_server/hp-mini-headless.jpg" title="Xfce desktop" alt="HP Mini netbook running Debian 12 with the Xfce desktop" class="img-fluid rounded z-depth-1" %}
+        <div class="caption">Debian 12 with the lightweight Xfce desktop, used for the initial setup</div>
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/project_home_server/filebrowser-web.jpg" title="Headless Operation" class="img-fluid rounded z-depth-1" %}
-        <div class="caption">Running headless with lid closed—no monitor needed</div>
+        {% include figure.liquid path="assets/img/project_home_server/filebrowser-web.jpg" title="Running headless" alt="HP Mini netbook closed and standing upright in a 3D-printed stand" class="img-fluid rounded z-depth-1" %}
+        <div class="caption">Running headless with the lid closed, in its custom 3D-printed stand</div>
     </div>
 </div>
 
@@ -147,6 +148,7 @@ The software stack is carefully selected to provide maximum functionality while 
 </div>
 
 **Additional Components:**
+
 - **OpenSSH** - Remote terminal access
 - **NetworkManager** - WiFi configuration and auto-connect
 - **systemd** - Service management and auto-start configuration
@@ -193,6 +195,7 @@ One of the project's strengths is providing multiple access methods to suit diff
             <p style="font-size: 0.85rem; line-height: 1.5;">Appears in Finder sidebar (Mac) or Network locations (Windows). Drag-and-drop file operations just like a local drive.</p>
         </div>
     </div>
+
 </div>
 
 ---
@@ -294,6 +297,7 @@ Most modern Linux distributions have dropped 32-bit support. Debian 12 was chose
 
 **2. WiFi Driver Compatibility**  
 The Broadcom BCM4312 WiFi adapter required proprietary firmware installation:
+
 ```bash
 sudo apt install firmware-b43-installer
 ```
@@ -312,7 +316,7 @@ Each challenge was documented in the comprehensive guides available in the GitHu
 
 ## Complete Documentation
 
-This project is fully documented with step-by-step guides covering every aspect of the installation and configuration:
+Everything in this post is documented step by step in the GitHub repository, so you can follow along on your own hardware:
 
 <div class="row mt-4 mb-4">
     <div class="col-md-6 mb-3">
@@ -333,6 +337,16 @@ This project is fully documented with step-by-step guides covering every aspect 
     <div class="col-md-6 mb-3">
         <a href="https://github.com/shameekvats/Old-laptop-home-server/blob/main/docs/TROUBLESHOOTING.md" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg" style="width: 100%;">
             🔧 Troubleshooting
+        </a>
+    </div>
+    <div class="col-md-6 mb-3">
+        <a href="https://github.com/shameekvats/Old-laptop-home-server/blob/main/docs/FINDER-PERMANENT-MOUNT.md" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg" style="width: 100%;">
+            🍎 Permanent Mac Finder Mount
+        </a>
+    </div>
+    <div class="col-md-6 mb-3">
+        <a href="https://github.com/shameekvats/Old-laptop-home-server/blob/main/docs/PROJECT-JOURNEY.md" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg" style="width: 100%;">
+            🧭 Project Journey Log
         </a>
     </div>
 </div>
@@ -372,6 +386,7 @@ This project embodies the principle of sustainable computing:
 
 **Cost Analysis:**  
 At 15W average power consumption, running 24/7 costs approximately:
+
 - **Daily:** 0.36 kWh
 - **Monthly:** ~11 kWh
 - **Yearly:** ~131 kWh (~$15-20 depending on electricity rates)
