@@ -4,7 +4,7 @@ title: "Early Steps in Industrial Robotics and Automation"
 date: 2025-12-18
 thumbnail: assets/img/project_robotics/industrial_robotics.mp4
 description: Setting up a simulated production line with Python and Dobot Magician
-tags: robotics automation python 
+tags: robotics automation python
 categories: engineering
 featured: true
 ---
@@ -16,6 +16,7 @@ To ensure smooth operation, I integrated a light sensor and an infrared sensor i
 ## The Setup
 
 The automated production line consists of:
+
 - **Dobot Magician robotic arm**: A versatile 4-axis robotic arm ideal for educational and light industrial applications
 - **Continuous conveyor belt**: Delivers colored cubes to the detection point
 - **Light sensor**: Identifies the color of each cube (red, green, or blue)
@@ -35,6 +36,7 @@ The workflow is straightforward but demonstrates key automation principles:
 ## Technical Challenges
 
 Working with real hardware presented interesting challenges:
+
 - **Sensor Calibration**: Getting accurate color detection required careful calibration of the light sensor
 - **Timing Synchronization**: Coordinating the conveyor belt speed with robot movements
 - **Error Handling**: Implementing fallback logic when sensors provide ambiguous readings
@@ -42,6 +44,7 @@ Working with real hardware presented interesting challenges:
 ## Lessons Learned
 
 This project taught me valuable lessons about the intersection of software and hardware:
+
 - The importance of robust error handling in physical systems
 - How sensor data can be unreliable and requires filtering
 - The value of incremental testing when working with robotics
@@ -63,6 +66,7 @@ Below is a video showcasing the setup in action:
 ## Next Steps
 
 This foundational project has opened doors to more advanced automation concepts. Future explorations might include:
+
 - Integrating computer vision for more complex object recognition
 - Implementing quality control checks during the sorting process
 - Scaling to multi-robot coordination
@@ -70,4 +74,4 @@ This foundational project has opened doors to more advanced automation concepts.
 
 ---
 
-*This project was completed as an introduction to industrial automation and represents my early steps in merging robotics with digital programming.*
+_This project was completed as an introduction to industrial automation and represents my early steps in merging robotics with digital programming._

@@ -8,8 +8,6 @@ category: portfolio #work
 related_publications: false #true
 ---
 
-
-
 At [Beyond Music ASBL](https://www.beyondmusic.lu/), I utilize my project management skills to co-organize and manage electronic music festivals, handling cross-functional teams through every phase of the project—from initiation and planning to execution and closure. My role involves strategic planning, risk management, and ensuring seamless collaboration to deliver successful events and experiences that resonate with our audience.
 
 ---
@@ -54,16 +52,16 @@ At [Beyond Music ASBL](https://www.beyondmusic.lu/), I utilize my project manage
             <div style="padding: 1.5rem;">
                 <h4 style="margin-top: 0; margin-bottom: 0.5rem;">Vianden Castle 2023</h4>
                 <p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 1rem;">First-ever electronic music event at historic castle</p>
-                
+
                 <!-- Event Stats -->
                 <div style="margin-bottom: 1rem;">
                     <span style="display: inline-block; background: #dc3545; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">Historic Venue</span>
                     <span style="display: inline-block; background: #0d6efd; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">2 Stages</span>
                     <span style="display: inline-block; background: #6c757d; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">8 Artists</span>
                 </div>
-                
+
                 <p style="font-size: 0.85rem; line-height: 1.5;">Pioneering event blending Vianden Castle's Roman-era heritage with innovative electronic music for an unforgettable experience.</p>
-                
+
                 <div style="margin-top: 1rem;">
                     <span class="btn btn-sm btn-outline-primary">View Details →</span>
                 </div>
@@ -82,22 +80,23 @@ At [Beyond Music ASBL](https://www.beyondmusic.lu/), I utilize my project manage
             <div style="padding: 1.5rem;">
                 <h4 style="margin-top: 0; margin-bottom: 0.5rem;">Harmony Festival</h4>
                 <p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 1rem;">Inaugural intimate festival at Place de l'Europe</p>
-                
+
                 <!-- Event Stats -->
                 <div style="margin-bottom: 1rem;">
                     <span style="display: inline-block; background: #ffc107; color: black; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">800 Attendees</span>
                     <span style="display: inline-block; background: #fd7e14; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-right: 0.25rem;">Denis Horvat</span>
                     <span style="display: inline-block; background: #6c757d; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">7 Artists</span>
                 </div>
-                
+
                 <p style="font-size: 0.85rem; line-height: 1.5;">Milestone event in the heart of Luxembourg featuring Denis Horvat's Grand Duchy debut with multi-sensory experience.</p>
-                
+
                 <div style="margin-top: 1rem;">
                     <span class="btn btn-sm btn-outline-primary">View Details →</span>
                 </div>
             </div>
         </div>
     </div>
+
 </div>
 
 <!-- Modal Backdrop -->

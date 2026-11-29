@@ -145,6 +145,7 @@ The hardware stack centers on the Raspberry Pi 5, chosen for its significant per
 </div>
 
 **Application Containers:**
+
 - **Nextcloud** — Self-hosted file sync and cloud storage (port 8080)
 - **Immich** — AI-powered photo library with mobile app auto-backup (port 2283)
 - **Home Assistant** — Smart home platform, also used for GPIO-based fan control (port 8123)
@@ -186,6 +187,7 @@ The hardware stack centers on the Raspberry Pi 5, chosen for its significant per
             <p style="font-size: 0.85rem; line-height: 1.5;">Documents, Photos, and Media shares auto-mount on Mac login via LaunchAgent. Credentials stored in Keychain.</p>
         </div>
     </div>
+
 </div>
 
 ---
@@ -221,7 +223,7 @@ The Radxa Penta Top Board exposes a 4-pin PWM fan header. Rather than a standalo
 
 A `sudo omv-salt deploy run compose` call regenerated the netplan network config using the interface name stored in OMV's `config.xml`—which had been set to `eth0`. On the Pi 5, the actual Ethernet interface is `end0`. The Pi became completely unreachable: no IP, no mDNS, no Tailscale.
 
-Recovery required mounting the SD card on a separate Linux machine, reading the systemd journal from the last boot to confirm the true interface name, then patching both the netplan file *and* `config.xml`—because patching only the netplan file would be overwritten on the next salt deploy.
+Recovery required mounting the SD card on a separate Linux machine, reading the systemd journal from the last boot to confirm the true interface name, then patching both the netplan file _and_ `config.xml`—because patching only the netplan file would be overwritten on the next salt deploy.
 
 ```bash
 # Fix the regenerated netplan
