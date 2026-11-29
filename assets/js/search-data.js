@@ -70,6 +70,28 @@ ninja.data = [{
           window.location.href = "/blog/2026/mini-lamps-design-fabrication/";
         
       },
+    },{id: "post-e-waste-server-build-turning-an-old-hp-mini-into-a-home-file-server",
+      
+        title: "E-Waste Server Build: Turning an Old HP Mini into a Home File Server...",
+      
+      description: "A step-by-step guide to turning a 32-bit HP Mini netbook into a low-power, headless file server with Debian 12, SSH, Samba and FileBrowser",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/e-waste-server-build-hp-mini/";
+        
+      },
+    },{id: "post-small-boards-real-builds-a-micro-bit-robot-arm-and-a-raspberry-pi-zero-ad-blocker",
+      
+        title: "Small Boards, Real Builds: A micro:bit Robot Arm and a Raspberry Pi Zero...",
+      
+      description: "Two small embedded projects, a micro:bit-controlled robot arm and a network-wide ad blocker with Pi-hole on a Raspberry Pi Zero",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2025/microbit-robot-arm-and-pi-hole/";
+        
+      },
     },{id: "post-breathing-new-life-into-a-surface-go-3-with-ubuntu",
       
         title: "Breathing New Life into a Surface Go 3 with Ubuntu",
@@ -108,16 +130,6 @@ ninja.data = [{
           description: "designing and fabricating functional parts",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3dprint/";
-            },},{id: "projects-embedded-systems",
-          title: 'embedded systems',
-          description: "micro:bit &amp; raspberry pi",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/chipset/";
-            },},{id: "projects-e-waste-server-build",
-          title: 'e-waste server build',
-          description: "converting an old HP Mini into a headless file server",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/e-waste-server/";
             },},{id: "projects-electrospinning",
           title: 'electrospinning',
           description: "nanofibers from polymer solutions",
