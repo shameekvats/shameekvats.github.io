@@ -1,10 +1,10 @@
 {% if site.enable_goatcounter_analytics and site.goatcounter_url %}
   <!-- GoatCounter visitor statistics: no cookies; the script is served from this site, only the count goes to the server -->
-  <!-- The path includes the website name, so several sites can share one dashboard, and drops anything after the question mark -->
+  <!-- The recorded path leaves out anything after the question mark -->
   <script>
     window.goatcounter = {
       path: function (p) {
-        return location.host + p.split('?')[0];
+        return p.split('?')[0];
       },
     };
   </script>

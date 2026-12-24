@@ -68,8 +68,8 @@ og_image: /assets/img/prof_pic.jpg # The site-wide (default for all links) Open 
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
 
-# GoatCounter: self-hosted, cookie-free visitor statistics (https://www.goatcounter.com).
-# Public address of the server, without a trailing slash. Nothing is loaded while this is empty.
+# GoatCounter: cookie-free visitor statistics (https://www.goatcounter.com).
+# Address of the dashboard, e.g. https://name.goatcounter.com, without a trailing slash. Nothing is loaded while this is empty.
 goatcounter_url:
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
 pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
