@@ -1,0 +1,16 @@
+{% if site.enable_goatcounter_analytics and site.goatcounter_url %}
+  <!-- GoatCounter visitor statistics: no cookies; the script is served from this site, only the count goes to the server -->
+  <!-- The path includes the website name, so several sites can share one dashboard, and drops anything after the question mark -->
+  <script>
+    window.goatcounter = {
+      path: function (p) {
+        return location.host + p.split('?')[0];
+      },
+    };
+  </script>
+  <script
+    defer
+    data-goatcounter="{{ site.goatcounter_url }}/count"
+    src="{{ '/assets/js/goatcounter-count.v5.js' | relative_url | bust_file_cache }}"
+  ></script>
+{% endif %}

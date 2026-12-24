@@ -68,9 +68,9 @@ og_image: /assets/img/prof_pic.jpg # The site-wide (default for all links) Open 
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
 
-# For Google Analytics, see https://support.google.com/analytics/answer/10447272?hl=en&ref_topic=14088998&sjid=5129943941510317771-SA#zippy=%2Cgoogle-sites
-# and follow the instructions for Google Sites. You will need to create a Google Analytics property and copy the Google tag ID.
-google_analytics: G-S59RCG3P3W # your Google Analytics measurement ID (format: G-XXXXXXXXXX)
+# GoatCounter: self-hosted, cookie-free visitor statistics (https://www.goatcounter.com).
+# Public address of the server, without a trailing slash. Nothing is loaded while this is empty.
+goatcounter_url:
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
 pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
 openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX)
@@ -367,7 +367,7 @@ lazy_loading_images: true # enables lazy loading of images (recommended)
 # Optional Features
 # -----------------------------------------------------------------------------
 
-enable_google_analytics: false # enables google analytics
+enable_goatcounter_analytics: false # enables GoatCounter (also needs goatcounter_url)
 enable_cronitor_analytics: false # enables cronitor RUM analytics
 enable_pirsch_analytics: false # enables Pirsch analytics (https://pirsch.io/)
 enable_openpanel_analytics: false # enables Openpanel analytics (https://openpanel.dev/)
