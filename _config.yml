@@ -70,7 +70,7 @@ og_image: /assets/img/prof_pic.jpg # The site-wide (default for all links) Open 
 
 # GoatCounter: cookie-free visitor statistics (https://www.goatcounter.com).
 # Address of the dashboard, e.g. https://name.goatcounter.com, without a trailing slash. Nothing is loaded while this is empty.
-goatcounter_url:
+goatcounter_url: https://shameekvats.goatcounter.com
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
 pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
 openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX)
@@ -367,7 +367,7 @@ lazy_loading_images: true # enables lazy loading of images (recommended)
 # Optional Features
 # -----------------------------------------------------------------------------
 
-enable_goatcounter_analytics: false # enables GoatCounter (also needs goatcounter_url)
+enable_goatcounter_analytics: true # enables GoatCounter (also needs goatcounter_url)
 enable_cronitor_analytics: false # enables cronitor RUM analytics
 enable_pirsch_analytics: false # enables Pirsch analytics (https://pirsch.io/)
 enable_openpanel_analytics: false # enables Openpanel analytics (https://openpanel.dev/)
